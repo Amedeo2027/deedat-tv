@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=1280, user-scalable=no">
+<title>الشيخ أحمد ديدات</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <div id="side">
+    <img id="photo" src="sheikh.jpg" alt="">
+    <h1>الشيخ<br>أحمد ديدات</h1>
+    <p class="sub">رحمه الله تعالى · فارس الدعوة</p>
+    <div id="count"></div>
+    <div id="tabs">
+      <button class="tab fc" data-tab="all">كل المحاضرات</button>
+      <button class="tab fc" data-tab="fav">المفضلة ★</button>
+      <button class="tab fc" data-tab="search">بحث</button>
+    </div>
+    <div id="hint">الأحمر: مفضلة · الأصفر: بحث<br>OK للتشغيل ملء الشاشة</div>
+  </div>
+  <div id="main">
+    <div id="search-box" class="hide">
+      <input id="search" class="fc" type="text" placeholder="اكتب كلمة من عنوان المحاضرة…">
+    </div>
+    <div id="list"></div>
+    <div id="empty" class="hide">لا توجد نتائج</div>
+  </div>
+</div>
+<div id="player" class="hide">
+  <object id="av-player" type="application/avplayer" style="position:absolute;top:0;left:0;width:1920px;height:1080px;"></object>
+  <video id="video"></video>
+  <div id="p-msg" class="hide"></div>
+  <div id="p-title"></div>
+  <div id="p-bar-wrap"><div id="p-bar"></div></div>
+  <div id="p-times"><span id="p-cur">0:00</span><span id="p-dur">0:00</span></div>
+  <div id="p-controls">
+    <button class="ctl fc" id="c-prev">⏮</button>
+    <button class="ctl fc" id="c-back">⏪</button>
+    <button class="ctl big fc" id="c-play">⏸</button>
+    <button class="ctl fc" id="c-fwd">⏩</button>
+    <button class="ctl fc" id="c-next">⏭</button>
+  </div>
+  <div id="p-hint">رجوع: إغلاق المشغّل · الأحمر: مفضلة</div>
+</div>
+<script src="$WEBAPIS/webapis/webapis.js"></script>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
